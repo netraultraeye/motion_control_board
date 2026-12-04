@@ -6,4 +6,7 @@
 	(lib (name "molex_picolock") (type "KiCad") (uri "${KIPRJMOD}/molex_picolock.pretty") (options "") (descr ""))
 	(lib (name "molex_sl") (type "KiCad") (uri "${KIPRJMOD}/molex_sl.pretty") (options "") (descr ""))
 	(lib (name "rp235x") (type "KiCad") (uri "${KIPRJMOD}/rp235x.pretty") (options "") (descr ""))
+	(lib (name "drv8434s") (type "KiCad") (uri "${KIPRJMOD}/drv8434s.pretty") (options "") (descr ""))
+	(lib (name "wago_733") (type "KiCad") (uri "${KIPRJMOD}/wago_733.pretty") (options "") (descr ""))
+	(lib (name "pheonix-connectors") (type "KiCad") (uri "${KIPRJMOD}/pheonix-connectors.pretty") (options "") (descr ""))
 )

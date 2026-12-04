@@ -50,7 +50,7 @@
         "silk_text_thickness": 0.1,
         "silk_text_upright": false,
         "zones": {
-          "border_display_style": 2,
+          "border_display_style": 0,
           "border_hatch_pitch": 0.5,
           "corner_radius": 0.0,
           "corner_smoothing": 0,
@@ -60,7 +60,7 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.5,
+          "min_clearance": 0.0,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 1,
@@ -515,6 +515,61 @@
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "clearance": 0.25,
+        "name": "HV",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.5,
+        "tuning_profile": "",
+        "via_diameter": 0.8,
+        "via_drill": 0.4
+      },
+      {
+        "clearance": 0.3,
+        "name": "HV_SHARED",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 3,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.5,
+        "tuning_profile": "",
+        "via_diameter": 0.8,
+        "via_drill": 0.4
+      },
+      {
+        "clearance": 0.25,
+        "name": "HV_SHORT",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.5,
+        "tuning_profile": "",
+        "via_diameter": 0.8,
+        "via_drill": 0.4
+      },
+      {
+        "clearance": 0.2,
+        "name": "VDIG",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 4,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.3,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      },
+      {
+        "clearance": 0.25,
+        "name": "WINDING",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.5,
+        "tuning_profile": "",
+        "via_diameter": 0.8,
+        "via_drill": 0.4
       }
     ],
     "meta": {
@@ -522,7 +577,44 @@
     },
     "net_colors": {},
     "netclass_assignments": {},
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "HV_SHARED",
+        "pattern": "+12V"
+      },
+      {
+        "netclass": "WINDING",
+        "pattern": "/stepper_driver/A+"
+      },
+      {
+        "netclass": "WINDING",
+        "pattern": "/stepper_driver/A-"
+      },
+      {
+        "netclass": "WINDING",
+        "pattern": "/stepper_driver/B+"
+      },
+      {
+        "netclass": "WINDING",
+        "pattern": "/stepper_driver/B-"
+      },
+      {
+        "netclass": "HV",
+        "pattern": "/stepper_driver/HV_SINGLE"
+      },
+      {
+        "netclass": "VDIG",
+        "pattern": "+3.3V"
+      },
+      {
+        "netclass": "HV_SHORT",
+        "pattern": "/stepper_driver/VMS1"
+      },
+      {
+        "netclass": "HV_SHORT",
+        "pattern": "/stepper_driver/VMS2"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {
@@ -530,7 +622,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
-      "step": "",
+      "step": "mcb.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -665,13 +757,29 @@
         "uuid": "2032c8af-d55b-45dc-b426-987eba9ab6b5"
       }
     ],
-    "used_designators": "#FLG1-4,#PWR15-16,#PWR24,#PWR26,#PWR37,#PWR42-51,#PWR82,#PWR88-89,#PWR102-104,#PWR106-111,C4,C7-11,C13-23,C25,C27-28,J1,J14-15,L2,R11-16,R49-55,SW1,U1-2,U4,U8,Y1",
+    "used_designators": "#FLG1-4,#PWR1-113,C1-64,D1-2,H1-5,J1-18,L1-2,NT1-12,Q1,R1-35,R49-55,SW1-2,U1-12,Y1",
     "variants": []
   },
   "sheets": [
     [
       "2032c8af-d55b-45dc-b426-987eba9ab6b5",
       "mcb"
+    ],
+    [
+      "71c2ad84-6999-4c15-bfc1-39549086f777",
+      "stepper_driver"
+    ],
+    [
+      "a876d8bf-ad54-47af-9043-1cfb0de71a62",
+      "stepper_driver1"
+    ],
+    [
+      "f1ef35bd-5625-4d04-b22d-9f570c287992",
+      "stepper_driver2"
+    ],
+    [
+      "f3ea4841-d3ed-43f8-9935-456861b0509a",
+      "stepper_driver3"
     ]
   ],
   "text_variables": {},
