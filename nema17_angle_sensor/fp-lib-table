@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "molex_picolock") (type "KiCad") (uri "${KIPRJMOD}/molex_picolock.pretty") (options "") (descr ""))
+)

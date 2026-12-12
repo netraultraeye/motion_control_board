@@ -1,0 +1,12 @@
+### Footprint positions - created on 2026-12-11T22:48:11 ###
+### Printed by KiCad version 10.0.7
+## Unit = mm, Angle = deg.
+## Side : top
+# Ref     Val               Package                                                       PosX       PosY       Rot  Side
+C1        100n              C_0603_1608Metric                                          75.5400   -58.4050  -90.0000  top
+D1        PESD5V0L1UL       D_SOD-882                                                  83.4400   -58.8000    0.0000  top
+J1        4_PIN_ACY         Molex_Pico-Lock_504050-0491_1x04-1MP_P1.50mm_Horizontal    78.8450   -64.3050    0.0000  top
+R1        4.7k              R_0603_1608Metric                                          77.4400   -58.4050  -90.0000  top
+R2        4.7k              R_0603_1608Metric                                          79.2650   -58.3800  -90.0000  top
+R3        4.7k              R_0603_1608Metric                                          81.1150   -58.3800  -90.0000  top
+## End

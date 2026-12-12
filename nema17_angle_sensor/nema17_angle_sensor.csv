@@ -1,0 +1,6 @@
+"Reference","Qty","Value","Footprint","Manufacturer","Part"
+"C1","1","100n","Capacitor_SMD:C_0603_1608Metric","Yageo","CC0603KRX7R8BB104"
+"D1","1","PESD5V0L1UL","Diode_SMD:D_SOD-882","UMW","PESD5V0L1UL"
+"J1","1","4_PIN_ACY","molex_picolock:Molex_Pico-Lock_504050-0491_1x04-1MP_P1.50mm_Horizontal","Molex","5040500491"
+"R1,R2,R3","3","4.7k","Resistor_SMD:R_0603_1608Metric","Yageo","RC0603FR-074K7L"
+"U1","1","MT6701CT","Package_SO:SO-8_3.9x4.9mm_P1.27mm","NOVOSENSE","MT6701CT-ACD-R"

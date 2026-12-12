@@ -1,0 +1,7 @@
+### Footprint positions - created on 2026-12-11T22:48:11 ###
+### Printed by KiCad version 10.0.7
+## Unit = mm, Angle = deg.
+## Side : bottom
+# Ref     Val       Package                      PosX       PosY       Rot  Side
+U1        MT6701CT  SO-8_3.9x4.9mm_P1.27mm    78.8250   -62.1250  180.0000  bottom
+## End
