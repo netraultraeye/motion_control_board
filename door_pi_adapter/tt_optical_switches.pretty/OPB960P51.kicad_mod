@@ -1,0 +1,244 @@
+(footprint "OPB960P51"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "d6ab93ec-d88a-44ba-844c-73ca47f98749")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "OPB960P51"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "cad9c937-aa28-4f92-9e87-72943717801e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bc31f2c4-a747-42b3-940c-c1c4dc45b02c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7e62b3af-b830-4b46-9a50-88e8d0556970")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start 6.16 -3.175)
+		(end 9.125 -3.175)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "7c15200a-2f0f-43b8-baca-6e1ad4da862a")
+	)
+	(fp_line
+		(start 9.125 3.175)
+		(end 6.16 3.175)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "356e6cfc-b488-4a76-b7fd-8846a6a44584")
+	)
+	(fp_rect
+		(start -6.16 -3.175)
+		(end 6.16 3.175)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "f82b50c4-d2bb-4401-91a0-b02fda076a6a")
+	)
+	(fp_arc
+		(start 9.125 -3.175)
+		(mid 12.3 0)
+		(end 9.125 3.175)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7b0a3999-cf87-48c1-b4b1-527476effc1a")
+	)
+	(fp_circle
+		(center -5.6 -2.625)
+		(end -5.375 -2.475)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "90cdc097-349f-42dc-b55d-c0a4e1d1823f")
+	)
+	(fp_circle
+		(center 9.515 0)
+		(end 11.105 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "d62e5bc1-773e-4a06-a0fc-1e0214d570c8")
+	)
+	(fp_line
+		(start 9.125 -3.175)
+		(end 9.125 3.175)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "Cmts.User")
+		(uuid "c064c30e-9188-46e7-ba77-bbf67f6881d3")
+	)
+	(fp_line
+		(start 12.3 3.45)
+		(end 12.3 -5.625)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "Cmts.User")
+		(uuid "7c18a107-412e-44db-9101-c351b1cfe3c0")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "3d5602dd-acda-4db5-8dc7-91f6a8fba490")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(dimension
+		(type orthogonal)
+		(layer "Cmts.User")
+		(uuid "b485adc9-d0f4-4e1a-8d60-503d2dbed755")
+		(pts
+			(xy -6.15 3.175) (xy 12.3 3.175)
+		)
+		(height 3.775)
+		(orientation 0)
+		(format
+			(prefix "")
+			(suffix "")
+			(units 3)
+			(units_format 0)
+			(precision 4)
+			(suppress_zeroes yes)
+		)
+		(style
+			(thickness 0.1)
+			(arrow_length 1.27)
+			(text_position_mode 0)
+			(arrow_direction outward)
+			(extension_height 0.58642)
+			(extension_offset 0.5)
+			(keep_text_aligned yes)
+		)
+		(gr_text "18.45"
+			(at 3.075 5.8 0)
+			(layer "Cmts.User")
+			(uuid "b485adc9-d0f4-4e1a-8d60-503d2dbed755")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at -4.065 -1.27)
+		(size 1.6 1.6)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "97dcae38-1f90-4557-8631-4a1e53554d13")
+	)
+	(pad "2" thru_hole circle
+		(at -4.065 1.27)
+		(size 1.6 1.6)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "29840ee4-ee66-4b55-b515-ab3f03a9c7a1")
+	)
+	(pad "3" thru_hole circle
+		(at 4.065 1.91)
+		(size 1.6 1.6)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "9f78f82e-daf2-461d-a161-0c58096f75d2")
+	)
+	(pad "4" thru_hole circle
+		(at 4.065 0)
+		(size 1.6 1.6)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "5677a965-774e-4481-942c-7b98657644cb")
+	)
+	(pad "5" thru_hole circle
+		(at 4.065 -1.91)
+		(size 1.6 1.6)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "322de473-7e24-4b33-82b0-e919f2eb392e")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/tt_optical_switches.pretty/OPB_Ptab_pins_fixed2-OPB960P51s_261211.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
