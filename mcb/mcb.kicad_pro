@@ -70,7 +70,76 @@
         }
       },
       "diff_pair_dimensions": [],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "lib_footprint_mismatch|121260392|66920000|01de6f75-5245-414c-8b37-fc1ad6672a06|00000000-0000-0000-0000-000000000000",
+          ""
+        ],
+        [
+          "starved_thermal|159950589|68619500|5977ff54-840d-4aa1-b71d-812fa920e2d7|4f8ad7f2-87e5-41b9-987a-ebd099ebe133|F.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|159950589|70569500|5977ff54-840d-4aa1-b71d-812fa920e2d7|c42ff7f2-96f5-4023-8240-20c676d77c9a|F.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|160010447|84519500|5977ff54-840d-4aa1-b71d-812fa920e2d7|d4662aff-85a4-47d8-b596-b58636712eb7|F.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|160010447|86469500|5977ff54-840d-4aa1-b71d-812fa920e2d7|fcf081ff-e73c-4528-92c1-2800e3d466f2|F.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|160025000|52787500|5977ff54-840d-4aa1-b71d-812fa920e2d7|33a8876a-ae83-4e45-a4b5-de23582f29b6|F.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|160025000|54737500|5977ff54-840d-4aa1-b71d-812fa920e2d7|d138b898-2a6c-4819-96d2-45341a772f82|F.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|160030610|100219500|5977ff54-840d-4aa1-b71d-812fa920e2d7|74258291-b2af-47e1-9b61-2aff17e4b428|F.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|160030610|102169500|5977ff54-840d-4aa1-b71d-812fa920e2d7|e22a5434-9793-42f8-9c1c-5ac10d3d793e|F.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|161900589|68619500|5977ff54-840d-4aa1-b71d-812fa920e2d7|5a4d2145-6b1e-46e1-ab18-1bee929fb2bd|F.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|161900589|70569500|5977ff54-840d-4aa1-b71d-812fa920e2d7|cff053fa-e49e-401f-adc6-50c0673b83c5|F.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|161960447|84519500|5977ff54-840d-4aa1-b71d-812fa920e2d7|2458a0b7-8985-43a5-8931-09328a256c49|F.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|161960447|86469500|5977ff54-840d-4aa1-b71d-812fa920e2d7|ffa7dd6d-860e-43fb-ab15-2b9ddc25aa41|F.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|161975000|52787500|5977ff54-840d-4aa1-b71d-812fa920e2d7|009a8645-b0c3-4b39-ac10-b2465b0ac9db|F.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|161975000|54737500|5977ff54-840d-4aa1-b71d-812fa920e2d7|f0fd7868-5b61-4654-9f7b-b724d0935886|F.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|161980610|100219500|5977ff54-840d-4aa1-b71d-812fa920e2d7|3838bc15-b62f-4f26-89be-7c6c7f909936|F.Cu",
+          ""
+        ],
+        [
+          "starved_thermal|161980610|102169500|5977ff54-840d-4aa1-b71d-812fa920e2d7|2ae6e6d3-0e9a-41b7-8785-e708c2d262e2|F.Cu",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -520,7 +589,7 @@
         "clearance": 0.25,
         "name": "HV",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 2,
+        "priority": 3,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.5,
         "tuning_profile": "",
@@ -528,10 +597,10 @@
         "via_drill": 0.4
       },
       {
-        "clearance": 0.3,
+        "clearance": 0.25,
         "name": "HV_SHARED",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 3,
+        "priority": 4,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.5,
         "tuning_profile": "",
@@ -542,7 +611,7 @@
         "clearance": 0.25,
         "name": "HV_SHORT",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 0,
+        "priority": 1,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.5,
         "tuning_profile": "",
@@ -551,9 +620,22 @@
       },
       {
         "clearance": 0.2,
+        "diff_pair_gap": 0.19,
+        "diff_pair_width": 0.135,
+        "name": "USB_90ohm",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.135,
+        "tuning_profile": "",
+        "via_diameter": 0.6,
+        "via_drill": 0.3
+      },
+      {
+        "clearance": 0.2,
         "name": "VDIG",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 4,
+        "priority": 5,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.3,
         "tuning_profile": "",
@@ -564,7 +646,7 @@
         "clearance": 0.25,
         "name": "WINDING",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 1,
+        "priority": 2,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.5,
         "tuning_profile": "",
@@ -613,6 +695,26 @@
       {
         "netclass": "HV_SHORT",
         "pattern": "/stepper_driver/VMS2"
+      },
+      {
+        "netclass": "VDIG",
+        "pattern": "+5V"
+      },
+      {
+        "netclass": "USB_90ohm",
+        "pattern": "/USB_DM"
+      },
+      {
+        "netclass": "USB_90ohm",
+        "pattern": "/USB_DP"
+      },
+      {
+        "netclass": "USB_90ohm",
+        "pattern": "/USB_P"
+      },
+      {
+        "netclass": "USB_90ohm",
+        "pattern": "/USB_N"
       }
     ]
   },
@@ -622,7 +724,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
-      "step": "mcb.step",
+      "step": "30-2055_motion_control_board_261211_01.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -707,12 +809,222 @@
           "label": "Datasheet",
           "name": "Datasheet",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Check_prices",
+          "name": "Check_prices",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Field5",
+          "name": "Field5",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Field6",
+          "name": "Field6",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Field7",
+          "name": "Field7",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Height",
+          "name": "Height",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "KLC_S4.2_DVDD",
+          "name": "KLC_S4.2_DVDD",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "KLC_S4.2_VREG_LX",
+          "name": "KLC_S4.2_VREG_LX",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Link",
+          "name": "Link",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MANUFACTURER",
+          "name": "MANUFACTURER",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MAXIMUM_PACKAGE_HEIGHT",
+          "name": "MAXIMUM_PACKAGE_HEIGHT",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MF",
+          "name": "MF",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MFGR",
+          "name": "MFGR",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MP",
+          "name": "MP",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MPN",
+          "name": "MPN",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer",
+          "name": "Manufacturer",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer_Name",
+          "name": "Manufacturer_Name",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer_Part_Number",
+          "name": "Manufacturer_Part_Number",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Mouser Part Number",
+          "name": "Mouser Part Number",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Mouser Price/Stock",
+          "name": "Mouser Price/Stock",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "PARTREV",
+          "name": "PARTREV",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Package",
+          "name": "Package",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Part",
+          "name": "Part",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Part Description",
+          "name": "Part Description",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Price",
+          "name": "Price",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "STANDARD",
+          "name": "STANDARD",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Device",
+          "name": "Sim.Device",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Pins",
+          "name": "Sim.Pins",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "SnapEDA_Link",
+          "name": "SnapEDA_Link",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "customer_supply",
+          "name": "customer_supply",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "manufacturer",
+          "name": "manufacturer",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Availability",
+          "name": "Availability",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Description",
+          "name": "Description",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Arrow Price/Stock",
+          "name": "Arrow Price/Stock",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "#",
+          "name": "${ITEM_NUMBER}",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Arrow Part Number",
+          "name": "Arrow Part Number",
+          "show": false
         }
       ],
       "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": true,
-      "name": "Default Editing",
+      "name": "",
       "sort_asc": true,
       "sort_field": "Reference"
     },
@@ -757,7 +1069,7 @@
         "uuid": "2032c8af-d55b-45dc-b426-987eba9ab6b5"
       }
     ],
-    "used_designators": "#FLG1-4,#PWR1-113,C1-64,D1-2,H1-5,J1-18,L1-2,NT1-12,Q1,R1-35,R49-55,SW1-2,U1-12,Y1",
+    "used_designators": "#FLG1-4,#PWR1-114,C1-64,D1-2,H1-5,J1-18,L1-2,NT1-12,Q1,R1-37,R49-55,SW1-2,U1-12,Y1",
     "variants": []
   },
   "sheets": [

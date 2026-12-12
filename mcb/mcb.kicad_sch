@@ -5222,9 +5222,13 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Mechanical:MountingHole"
+		(symbol "Mechanical:MountingHole_Pad"
+			(pin_numbers
+				(hide yes)
+			)
 			(pin_names
 				(offset 1.016)
+				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom no)
@@ -5232,7 +5236,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "H"
-				(at 0 5.08 0)
+				(at 0 6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -5241,8 +5245,8 @@
 					)
 				)
 			)
-			(property "Value" "MountingHole"
-				(at 0 3.175 0)
+			(property "Value" "MountingHole_Pad"
+				(at 0 4.445 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -5273,7 +5277,7 @@
 					)
 				)
 			)
-			(property "Description" "Mounting Hole without connection"
+			(property "Description" "Mounting Hole with connection"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5295,7 +5299,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "MountingHole*"
+			(property "ki_fp_filters" "MountingHole*Pad*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5306,9 +5310,9 @@
 					)
 				)
 			)
-			(symbol "MountingHole_0_1"
+			(symbol "MountingHole_Pad_0_1"
 				(circle
-					(center 0 0)
+					(center 0 1.27)
 					(radius 1.27)
 					(stroke
 						(width 1.27)
@@ -5316,6 +5320,26 @@
 					)
 					(fill
 						(type none)
+					)
+				)
+			)
+			(symbol "MountingHole_Pad_1_1"
+				(pin input line
+					(at 0 -2.54 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
 					)
 				)
 			)
@@ -8055,12 +8079,6 @@
 		(uuid "fba3f529-78f0-4101-b8db-f368ecf9b0e1")
 	)
 	(junction
-		(at 130.81 34.29)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0198212f-2a7b-4787-8e5a-0e9806ca4f35")
-	)
-	(junction
 		(at 345.44 40.64)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8077,6 +8095,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "02246a6e-bdcb-4b13-88db-4168fc45d321")
+	)
+	(junction
+		(at 353.06 146.05)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "089e5223-87b4-47f7-9c80-63a2afb6d1c2")
 	)
 	(junction
 		(at 350.52 242.57)
@@ -8209,6 +8233,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "54381cac-a29d-4688-9912-be77d2aea8c4")
+	)
+	(junction
+		(at 356.87 187.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "57d7afd3-043f-4118-9e2a-71e4ad890971")
+	)
+	(junction
+		(at 356.87 143.51)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5ceaa541-b9ae-4293-b244-5e83da4223f1")
 	)
 	(junction
 		(at 312.42 40.64)
@@ -8349,6 +8385,12 @@
 		(uuid "9ae5340f-dec9-4125-9301-86478f581396")
 	)
 	(junction
+		(at 353.06 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9bd50ffc-5d38-41e1-bb43-1274ec3c75c5")
+	)
+	(junction
 		(at 280.67 80.01)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8463,6 +8505,12 @@
 		(uuid "dc0aac65-cca9-4720-99b2-b6bad6fe78fe")
 	)
 	(junction
+		(at 356.87 208.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e4cf991c-e9a2-43ba-b895-37900f7eaf0a")
+	)
+	(junction
 		(at 166.37 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8539,12 +8587,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fd205585-18d6-43f5-a8dc-fb31fa372af0")
-	)
-	(junction
-		(at 130.81 22.86)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fef5eede-63a9-48d9-b211-e10ee8fcdcc0")
 	)
 	(no_connect
 		(at 111.76 125.73)
@@ -8668,6 +8710,16 @@
 	)
 	(wire
 		(pts
+			(xy 353.06 127) (xy 353.06 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04581027-4420-4a34-be70-b15c84600745")
+	)
+	(wire
+		(pts
 			(xy 111.76 215.9) (xy 111.76 207.01)
 		)
 		(stroke
@@ -8688,7 +8740,7 @@
 	)
 	(wire
 		(pts
-			(xy 346.71 146.05) (xy 356.87 146.05)
+			(xy 346.71 146.05) (xy 353.06 146.05)
 		)
 		(stroke
 			(width 0)
@@ -8888,7 +8940,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 105.41) (xy 166.37 105.41)
+			(xy 140.97 105.41) (xy 166.37 105.41)
 		)
 		(stroke
 			(width 0)
@@ -8978,16 +9030,6 @@
 	)
 	(wire
 		(pts
-			(xy 143.51 22.86) (xy 130.81 22.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "34a8bbb9-8e1a-4c0b-9922-9f44a631846e")
-	)
-	(wire
-		(pts
 			(xy 175.26 91.44) (xy 177.8 91.44)
 		)
 		(stroke
@@ -9015,6 +9057,16 @@
 			(type default)
 		)
 		(uuid "367c817c-e221-43a1-8260-08768678ca1a")
+	)
+	(wire
+		(pts
+			(xy 353.06 134.62) (xy 353.06 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3743c788-e125-483e-8e52-1e877b630dee")
 	)
 	(wire
 		(pts
@@ -9308,16 +9360,6 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 33.02) (xy 130.81 34.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4d1e9abb-795a-4704-8a0f-021146ba50d5")
-	)
-	(wire
-		(pts
 			(xy 181.61 34.29) (xy 194.31 34.29)
 		)
 		(stroke
@@ -9508,7 +9550,17 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 105.41) (xy 113.03 105.41)
+			(xy 356.87 207.01) (xy 356.87 208.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61866743-a779-48f3-a822-bb7acd926dcc")
+	)
+	(wire
+		(pts
+			(xy 111.76 105.41) (xy 133.35 105.41)
 		)
 		(stroke
 			(width 0)
@@ -9525,16 +9577,6 @@
 			(type default)
 		)
 		(uuid "65f380b8-800e-48f9-84a3-3ca92b6a125a")
-	)
-	(wire
-		(pts
-			(xy 130.81 34.29) (xy 143.51 34.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "665a9542-e3dd-4d4e-beca-c717125e3839")
 	)
 	(wire
 		(pts
@@ -9638,7 +9680,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 107.95) (xy 113.03 107.95)
+			(xy 111.76 107.95) (xy 133.35 107.95)
 		)
 		(stroke
 			(width 0)
@@ -9788,16 +9830,6 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 25.4) (xy 130.81 22.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8316c60e-670b-405c-8b3d-7235df4ca6f2")
-	)
-	(wire
-		(pts
 			(xy 382.27 180.34) (xy 389.89 180.34)
 		)
 		(stroke
@@ -9808,7 +9840,7 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 22.86) (xy 130.81 22.86)
+			(xy 118.11 22.86) (xy 143.51 22.86)
 		)
 		(stroke
 			(width 0)
@@ -10218,6 +10250,16 @@
 	)
 	(wire
 		(pts
+			(xy 356.87 124.46) (xy 353.06 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "accccb75-3bc1-4eb2-85d5-8f92b68730ad")
+	)
+	(wire
+		(pts
 			(xy 152.4 207.01) (xy 190.5 207.01)
 		)
 		(stroke
@@ -10528,6 +10570,16 @@
 	)
 	(wire
 		(pts
+			(xy 356.87 142.24) (xy 356.87 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7f35e9f-f865-4cde-a5dc-2753d2dc3c1a")
+	)
+	(wire
+		(pts
 			(xy 234.95 102.87) (xy 237.49 102.87)
 		)
 		(stroke
@@ -10718,6 +10770,16 @@
 	)
 	(wire
 		(pts
+			(xy 353.06 146.05) (xy 356.87 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8901961-e061-4f40-9dde-c6db9418f571")
+	)
+	(wire
+		(pts
 			(xy 143.51 243.84) (xy 102.87 243.84)
 		)
 		(stroke
@@ -10795,6 +10857,16 @@
 			(type default)
 		)
 		(uuid "e5e990a1-eb75-4d1a-9443-bbd28be6cf66")
+	)
+	(wire
+		(pts
+			(xy 356.87 134.62) (xy 356.87 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8d82aeb-7d05-4e8e-902f-f44438f4f2b9")
 	)
 	(wire
 		(pts
@@ -11028,7 +11100,7 @@
 	)
 	(wire
 		(pts
-			(xy 120.65 107.95) (xy 166.37 107.95)
+			(xy 140.97 107.95) (xy 166.37 107.95)
 		)
 		(stroke
 			(width 0)
@@ -11068,7 +11140,7 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 34.29) (xy 130.81 34.29)
+			(xy 118.11 34.29) (xy 143.51 34.29)
 		)
 		(stroke
 			(width 0)
@@ -11356,8 +11428,8 @@
 		)
 		(uuid "2cda2ce9-bc7f-4096-a1de-a1f77ed8e3a8")
 	)
-	(label "USB_DM"
-		(at 125.73 105.41 0)
+	(label "USB_N"
+		(at 140.97 105.41 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11416,16 +11488,6 @@
 		)
 		(uuid "4e4a2237-d607-4831-a78e-f44a15c155b8")
 	)
-	(label "STEPPER_VREF"
-		(at 54.61 227.33 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "524e9dbb-3acb-4099-8b5a-c09ddc0f4030")
-	)
 	(label "COM_NSLEEP"
 		(at 102.87 243.84 180)
 		(effects
@@ -11445,6 +11507,16 @@
 			(justify left bottom)
 		)
 		(uuid "54a79ec9-fb84-4738-900f-0c4f4653018f")
+	)
+	(label "USB_MCU_P"
+		(at 113.03 107.95 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5bd0fe99-701d-4ba4-a4d5-55e50cffe4f3")
 	)
 	(label "SCL0"
 		(at 281.94 102.87 0)
@@ -11626,8 +11698,8 @@
 		)
 		(uuid "7fc428ac-44e3-4e70-b4a3-abd01e35267b")
 	)
-	(label "USB_DP"
-		(at 125.73 107.95 0)
+	(label "USB_P"
+		(at 140.97 107.95 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -11856,6 +11928,16 @@
 		)
 		(uuid "d66e0721-e541-4580-bb78-d0c126f3cc0f")
 	)
+	(label "USB_MCU_N"
+		(at 113.03 105.41 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d7ca7fc4-dce0-41c2-8184-378c453e9faf")
+	)
 	(label "STEP_C_EN"
 		(at 60.96 118.11 180)
 		(effects
@@ -11998,6 +12080,30 @@
 			)
 		)
 	)
+	(global_label "STEPPER_VREF"
+		(shape input)
+		(at 54.61 227.33 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "8cf732c5-6263-4168-816b-7b0c845bdcca")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 71.4441 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(symbol
 		(lib_name "GND_16")
 		(lib_id "power:GND")
@@ -12077,8 +12183,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 24.13 36.83 0)
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 17.78 40.64 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12089,7 +12195,7 @@
 		(fields_autoplaced yes)
 		(uuid "044c8a87-6378-43c6-bad7-f310a54e9f72")
 		(property "Reference" "H4"
-			(at 26.67 35.5599 0)
+			(at 20.32 38.0999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12099,8 +12205,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MountingHole"
-			(at 26.67 38.0999 0)
+		(property "Value" "MountingHole_Pad"
+			(at 20.32 40.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12110,8 +12216,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_4.3mm_M4"
-			(at 24.13 36.83 0)
+		(property "Footprint" "pem_mounting_holes:PEM_MountingHole_4mm_Pad"
+			(at 17.78 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12122,7 +12228,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 24.13 36.83 0)
+			(at 17.78 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12132,8 +12238,8 @@
 				)
 			)
 		)
-		(property "Description" "Mounting Hole without connection"
-			(at 24.13 36.83 0)
+		(property "Description" "Mounting Hole with connection"
+			(at 17.78 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12142,6 +12248,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(pin "1"
+			(uuid "d37a63a2-6423-4617-8199-e7ce066c2647")
 		)
 		(instances
 			(project "mcb"
@@ -12153,8 +12262,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 24.13 21.59 0)
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 17.78 16.51 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12165,7 +12274,7 @@
 		(fields_autoplaced yes)
 		(uuid "045dfaa8-1b23-4918-ab53-076eee33b73b")
 		(property "Reference" "H1"
-			(at 26.67 20.3199 0)
+			(at 20.32 13.9699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12175,8 +12284,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MountingHole"
-			(at 26.67 22.8599 0)
+		(property "Value" "MountingHole_Pad"
+			(at 20.32 16.5099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12186,8 +12295,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_4.3mm_M4"
-			(at 24.13 21.59 0)
+		(property "Footprint" "pem_mounting_holes:PEM_MountingHole_4mm_Pad"
+			(at 17.78 16.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12198,7 +12307,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 24.13 21.59 0)
+			(at 17.78 16.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12208,8 +12317,8 @@
 				)
 			)
 		)
-		(property "Description" "Mounting Hole without connection"
-			(at 24.13 21.59 0)
+		(property "Description" "Mounting Hole with connection"
+			(at 17.78 16.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12218,6 +12327,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(pin "1"
+			(uuid "e494ff39-a9c0-48bd-881b-0d204e0bb78a")
 		)
 		(instances
 			(project "mcb"
@@ -12644,6 +12756,83 @@
 			(project "mcb"
 				(path "/2032c8af-d55b-45dc-b426-987eba9ab6b5"
 					(reference "#PWR014")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 17.78 19.05 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0e109137-1783-42de-a936-aa23217487ca")
+		(property "Reference" "#PWR0114"
+			(at 17.78 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 21.59 20.828 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 17.78 19.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 17.78 19.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 17.78 19.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a4a6d71c-a568-484a-af80-c084d0f6221d")
+		)
+		(instances
+			(project "mcb"
+				(path "/2032c8af-d55b-45dc-b426-987eba9ab6b5"
+					(reference "#PWR0114")
 					(unit 1)
 				)
 			)
@@ -13947,6 +14136,83 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
+		(at 356.87 180.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1a39a271-995d-48d5-a7ab-45005e854cee")
+		(property "Reference" "#PWR0109"
+			(at 356.87 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 359.664 178.562 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 356.87 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 356.87 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 356.87 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cd748b86-e9fb-4635-8634-c771e9ace250")
+		)
+		(instances
+			(project "mcb"
+				(path "/2032c8af-d55b-45dc-b426-987eba9ab6b5"
+					(reference "#PWR0109")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
 		(at 346.71 185.42 0)
 		(unit 1)
 		(body_style 1)
@@ -14094,6 +14360,296 @@
 			(project "mcb"
 				(path "/2032c8af-d55b-45dc-b426-987eba9ab6b5"
 					(reference "#PWR0103")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 356.87 203.2 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "203b4f8d-7cf1-47d9-acd2-809ac3fa1490")
+		(property "Reference" "R35"
+			(at 361.95 204.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 361.95 201.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 358.648 203.2 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 356.87 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 356.87 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "RC0603JR-0710KL"
+			(at 356.87 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 356.87 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer" ""
+			(at 356.87 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" ""
+			(at 356.87 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Arrow Part Number" ""
+			(at 356.87 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Arrow Price/Stock" ""
+			(at 356.87 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field5" ""
+			(at 356.87 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" ""
+			(at 356.87 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field7" ""
+			(at 356.87 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 356.87 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 356.87 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 356.87 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" ""
+			(at 356.87 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Description" ""
+			(at 356.87 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 356.87 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 356.87 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.2_DVDD" ""
+			(at 356.87 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.2_VREG_LX" ""
+			(at 356.87 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "customer_supply" "False"
+			(at 356.87 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "049dfcc0-8761-4733-a57a-9240136a6338")
+		)
+		(pin "1"
+			(uuid "050f2004-5fee-4ff6-aca2-d4d709b65fa6")
+		)
+		(instances
+			(project "mcb"
+				(path "/2032c8af-d55b-45dc-b426-987eba9ab6b5"
+					(reference "R35")
 					(unit 1)
 				)
 			)
@@ -15176,19 +15732,18 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 24.13 26.67 0)
+		(lib_id "Device:R")
+		(at 353.06 130.81 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "25dc02d9-74d7-4a5c-99eb-0dc18bdc61bf")
-		(property "Reference" "H2"
-			(at 26.67 25.3999 0)
+		(uuid "2b61c906-19bf-4fff-b8c1-64c064e4909e")
+		(property "Reference" "R37"
+			(at 351.282 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15198,8 +15753,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MountingHole"
-			(at 26.67 27.9399 0)
+		(property "Value" "10k"
+			(at 351.282 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15209,8 +15764,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_4.3mm_M4"
-			(at 24.13 26.67 0)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 354.838 130.81 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15221,7 +15776,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 24.13 26.67 0)
+			(at 353.06 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15231,8 +15786,8 @@
 				)
 			)
 		)
-		(property "Description" "Mounting Hole without connection"
-			(at 24.13 26.67 0)
+		(property "Description" "Resistor"
+			(at 353.06 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15241,11 +15796,226 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Part" "RC0603JR-0710KL"
+			(at 353.06 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 353.06 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer" ""
+			(at 353.06 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" ""
+			(at 353.06 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Arrow Part Number" ""
+			(at 353.06 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Arrow Price/Stock" ""
+			(at 353.06 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field5" ""
+			(at 353.06 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" ""
+			(at 353.06 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field7" ""
+			(at 353.06 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 353.06 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 353.06 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 353.06 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" ""
+			(at 353.06 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Description" ""
+			(at 353.06 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 353.06 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 353.06 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.2_DVDD" ""
+			(at 353.06 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.2_VREG_LX" ""
+			(at 353.06 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "customer_supply" "False"
+			(at 353.06 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "bb982f35-e16a-4c61-bbc4-d13ea48f662f")
+		)
+		(pin "1"
+			(uuid "40df87b9-fd9f-4624-ab28-566bd26488e1")
 		)
 		(instances
 			(project "mcb"
 				(path "/2032c8af-d55b-45dc-b426-987eba9ab6b5"
-					(reference "H2")
+					(reference "R37")
 					(unit 1)
 				)
 			)
@@ -16353,6 +17123,373 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 17.78 43.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3b89bc79-2372-42d2-8451-6877a0ae07af")
+		(property "Reference" "#PWR0111"
+			(at 17.78 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 21.336 44.958 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 17.78 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 17.78 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 17.78 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "98c8911f-79ce-4d73-8db9-48a1cbde0b83")
+		)
+		(instances
+			(project "mcb"
+				(path "/2032c8af-d55b-45dc-b426-987eba9ab6b5"
+					(reference "#PWR0111")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 356.87 184.15 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3c2af0af-4d16-4c94-8a4c-d0b13fb25744")
+		(property "Reference" "R34"
+			(at 361.95 185.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 361.95 182.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 358.648 184.15 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 356.87 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 356.87 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "RC0603JR-0710KL"
+			(at 356.87 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 356.87 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer" ""
+			(at 356.87 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" ""
+			(at 356.87 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Arrow Part Number" ""
+			(at 356.87 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Arrow Price/Stock" ""
+			(at 356.87 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field5" ""
+			(at 356.87 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" ""
+			(at 356.87 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field7" ""
+			(at 356.87 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 356.87 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 356.87 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 356.87 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" ""
+			(at 356.87 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Description" ""
+			(at 356.87 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 356.87 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 356.87 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.2_DVDD" ""
+			(at 356.87 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.2_VREG_LX" ""
+			(at 356.87 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "customer_supply" "False"
+			(at 356.87 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "dc4536a4-0ded-4a91-b9c4-716ba6519a65")
+		)
+		(pin "1"
+			(uuid "16e5b489-28d7-4126-9024-76becd284d46")
+		)
+		(instances
+			(project "mcb"
+				(path "/2032c8af-d55b-45dc-b426-987eba9ab6b5"
+					(reference "R34")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 237.49 96.52 0)
 		(unit 1)
@@ -16925,7 +18062,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 116.84 107.95 90)
+		(at 137.16 107.95 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16935,7 +18072,7 @@
 		(dnp no)
 		(uuid "4a8c1cef-c17f-49da-b77a-5bab35652798")
 		(property "Reference" "R8"
-			(at 116.586 110.236 90)
+			(at 136.906 110.236 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16945,7 +18082,7 @@
 			)
 		)
 		(property "Value" "33"
-			(at 116.84 107.95 90)
+			(at 137.16 107.95 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16955,7 +18092,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 116.84 109.728 90)
+			(at 137.16 109.728 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16966,7 +18103,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 116.84 107.95 0)
+			(at 137.16 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16977,7 +18114,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 116.84 107.95 0)
+			(at 137.16 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16988,7 +18125,7 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
-			(at 116.84 107.95 0)
+			(at 137.16 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16999,7 +18136,7 @@
 			)
 		)
 		(property "Part" "RC0603FR-0733RL"
-			(at 116.84 107.95 0)
+			(at 137.16 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17010,7 +18147,7 @@
 			)
 		)
 		(property "Arrow Part Number" ""
-			(at 116.84 107.95 90)
+			(at 137.16 107.95 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17021,7 +18158,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" ""
-			(at 116.84 107.95 90)
+			(at 137.16 107.95 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17032,7 +18169,7 @@
 			)
 		)
 		(property "Field5" ""
-			(at 116.84 107.95 90)
+			(at 137.16 107.95 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17043,7 +18180,7 @@
 			)
 		)
 		(property "Field6" ""
-			(at 116.84 107.95 90)
+			(at 137.16 107.95 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17054,7 +18191,7 @@
 			)
 		)
 		(property "Field7" ""
-			(at 116.84 107.95 90)
+			(at 137.16 107.95 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17065,7 +18202,7 @@
 			)
 		)
 		(property "Manufacturer_Name" ""
-			(at 116.84 107.95 90)
+			(at 137.16 107.95 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17076,7 +18213,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" ""
-			(at 116.84 107.95 90)
+			(at 137.16 107.95 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17087,7 +18224,7 @@
 			)
 		)
 		(property "Mouser Part Number" ""
-			(at 116.84 107.95 90)
+			(at 137.16 107.95 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17098,7 +18235,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" ""
-			(at 116.84 107.95 90)
+			(at 137.16 107.95 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17109,7 +18246,7 @@
 			)
 		)
 		(property "Part Description" ""
-			(at 116.84 107.95 90)
+			(at 137.16 107.95 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17120,7 +18257,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 116.84 107.95 90)
+			(at 137.16 107.95 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17131,7 +18268,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 116.84 107.95 90)
+			(at 137.16 107.95 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17142,7 +18279,7 @@
 			)
 		)
 		(property "KLC_S4.2_DVDD" ""
-			(at 116.84 107.95 90)
+			(at 137.16 107.95 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17153,7 +18290,7 @@
 			)
 		)
 		(property "KLC_S4.2_VREG_LX" ""
-			(at 116.84 107.95 90)
+			(at 137.16 107.95 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17164,7 +18301,7 @@
 			)
 		)
 		(property "customer_supply" "False"
-			(at 116.84 107.95 90)
+			(at 137.16 107.95 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18549,6 +19686,83 @@
 			(project "mcb"
 				(path "/2032c8af-d55b-45dc-b426-987eba9ab6b5"
 					(reference "U9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 356.87 199.39 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "59f7fda5-a106-4894-a829-ab301ca470bd")
+		(property "Reference" "#PWR0110"
+			(at 356.87 203.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 359.664 197.612 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 356.87 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 356.87 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 356.87 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ed6f2427-2222-4eb7-b70e-c19a74f9ecf8")
+		)
+		(instances
+			(project "mcb"
+				(path "/2032c8af-d55b-45dc-b426-987eba9ab6b5"
+					(reference "#PWR0110")
 					(unit 1)
 				)
 			)
@@ -23485,6 +24699,296 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 356.87 138.43 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8de0f38c-db52-464e-84bc-7cf9d33880d9")
+		(property "Reference" "R36"
+			(at 361.95 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 361.95 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 358.648 138.43 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 356.87 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 356.87 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part" "RC0603JR-0710KL"
+			(at 356.87 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 356.87 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer" ""
+			(at 356.87 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" ""
+			(at 356.87 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Arrow Part Number" ""
+			(at 356.87 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Arrow Price/Stock" ""
+			(at 356.87 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field5" ""
+			(at 356.87 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field6" ""
+			(at 356.87 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field7" ""
+			(at 356.87 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Name" ""
+			(at 356.87 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer_Part_Number" ""
+			(at 356.87 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 356.87 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Mouser Price/Stock" ""
+			(at 356.87 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Description" ""
+			(at 356.87 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" ""
+			(at 356.87 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" ""
+			(at 356.87 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.2_DVDD" ""
+			(at 356.87 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.2_VREG_LX" ""
+			(at 356.87 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "customer_supply" "False"
+			(at 356.87 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "4fcbe5e4-d690-460d-9015-e5d019743078")
+		)
+		(pin "1"
+			(uuid "f1f9b37c-f1c1-43fe-8064-90d89b6b4540")
+		)
+		(instances
+			(project "mcb"
+				(path "/2032c8af-d55b-45dc-b426-987eba9ab6b5"
+					(reference "R36")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 231.14 198.12 0)
 		(unit 1)
@@ -27001,7 +28505,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 116.84 105.41 90)
+		(at 137.16 105.41 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -27011,7 +28515,7 @@
 		(dnp no)
 		(uuid "bf9152ee-fd8b-470e-b8cb-c897b43abb91")
 		(property "Reference" "R7"
-			(at 116.84 103.378 90)
+			(at 137.16 103.378 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27021,7 +28525,7 @@
 			)
 		)
 		(property "Value" "33"
-			(at 116.84 105.41 90)
+			(at 137.16 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27031,7 +28535,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 116.84 107.188 90)
+			(at 137.16 107.188 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27042,7 +28546,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 116.84 105.41 0)
+			(at 137.16 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27053,7 +28557,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 116.84 105.41 0)
+			(at 137.16 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27064,7 +28568,7 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
-			(at 116.84 105.41 0)
+			(at 137.16 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27075,7 +28579,7 @@
 			)
 		)
 		(property "Part" "RC0603FR-0733RL"
-			(at 116.84 105.41 0)
+			(at 137.16 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27086,7 +28590,7 @@
 			)
 		)
 		(property "Arrow Part Number" ""
-			(at 116.84 105.41 90)
+			(at 137.16 105.41 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27097,7 +28601,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" ""
-			(at 116.84 105.41 90)
+			(at 137.16 105.41 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27108,7 +28612,7 @@
 			)
 		)
 		(property "Field5" ""
-			(at 116.84 105.41 90)
+			(at 137.16 105.41 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27119,7 +28623,7 @@
 			)
 		)
 		(property "Field6" ""
-			(at 116.84 105.41 90)
+			(at 137.16 105.41 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27130,7 +28634,7 @@
 			)
 		)
 		(property "Field7" ""
-			(at 116.84 105.41 90)
+			(at 137.16 105.41 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27141,7 +28645,7 @@
 			)
 		)
 		(property "Manufacturer_Name" ""
-			(at 116.84 105.41 90)
+			(at 137.16 105.41 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27152,7 +28656,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" ""
-			(at 116.84 105.41 90)
+			(at 137.16 105.41 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27163,7 +28667,7 @@
 			)
 		)
 		(property "Mouser Part Number" ""
-			(at 116.84 105.41 90)
+			(at 137.16 105.41 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27174,7 +28678,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" ""
-			(at 116.84 105.41 90)
+			(at 137.16 105.41 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27185,7 +28689,7 @@
 			)
 		)
 		(property "Part Description" ""
-			(at 116.84 105.41 90)
+			(at 137.16 105.41 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27196,7 +28700,7 @@
 			)
 		)
 		(property "Sim.Device" ""
-			(at 116.84 105.41 90)
+			(at 137.16 105.41 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27207,7 +28711,7 @@
 			)
 		)
 		(property "Sim.Pins" ""
-			(at 116.84 105.41 90)
+			(at 137.16 105.41 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27218,7 +28722,7 @@
 			)
 		)
 		(property "KLC_S4.2_DVDD" ""
-			(at 116.84 105.41 90)
+			(at 137.16 105.41 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27229,7 +28733,7 @@
 			)
 		)
 		(property "KLC_S4.2_VREG_LX" ""
-			(at 116.84 105.41 90)
+			(at 137.16 105.41 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27240,7 +28744,7 @@
 			)
 		)
 		(property "customer_supply" "False"
-			(at 116.84 105.41 90)
+			(at 137.16 105.41 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30804,6 +32308,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 17.78 30.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d81bc124-9400-4f19-82bc-c2f9acec75e6")
+		(property "Reference" "#PWR0113"
+			(at 17.78 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 21.59 32.258 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 17.78 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 17.78 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 17.78 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "efc1f4ef-31f9-4b79-9ba4-798cf456f788")
+		)
+		(instances
+			(project "mcb"
+				(path "/2032c8af-d55b-45dc-b426-987eba9ab6b5"
+					(reference "#PWR0113")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 44.45 76.2 0)
 		(unit 1)
@@ -31322,6 +32903,83 @@
 			(project "mcb"
 				(path "/2032c8af-d55b-45dc-b426-987eba9ab6b5"
 					(reference "SW1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 353.06 124.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "dd0915e7-21d9-47f8-bb02-fe5b41c06a41")
+		(property "Reference" "#PWR0112"
+			(at 353.06 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 355.854 122.682 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 353.06 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 353.06 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 353.06 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d9b69af5-2750-43cb-848d-f16ff87685e9")
+		)
+		(instances
+			(project "mcb"
+				(path "/2032c8af-d55b-45dc-b426-987eba9ab6b5"
+					(reference "#PWR0112")
 					(unit 1)
 				)
 			)
@@ -32741,307 +34399,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 130.81 29.21 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e4ec5bba-31e0-46b3-bae1-52e0f42546a2")
-		(property "Reference" "C10"
-			(at 134.62 27.9399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100n"
-			(at 134.62 30.4799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 131.7752 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 130.81 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 130.81 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Link" ""
-			(at 130.81 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part" "CC0603KRX7R8BB104"
-			(at 130.81 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Yageo"
-			(at 130.81 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "manufacturer" ""
-			(at 130.81 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Height" ""
-			(at 130.81 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Arrow Part Number" ""
-			(at 130.81 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Arrow Price/Stock" ""
-			(at 130.81 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field5" ""
-			(at 130.81 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field6" ""
-			(at 130.81 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field7" ""
-			(at 130.81 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer_Name" ""
-			(at 130.81 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer_Part_Number" ""
-			(at 130.81 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Part Number" ""
-			(at 130.81 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Price/Stock" ""
-			(at 130.81 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Description" ""
-			(at 130.81 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" ""
-			(at 130.81 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" ""
-			(at 130.81 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S4.2_DVDD" ""
-			(at 130.81 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "KLC_S4.2_VREG_LX" ""
-			(at 130.81 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "customer_supply" "False"
-			(at 130.81 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9555fcee-3cc8-4ebd-b2db-cb5ea36be61b")
-		)
-		(pin "2"
-			(uuid "ae4b5600-debf-4796-a6ba-8c84a828dcfb")
-		)
-		(instances
-			(project "mcb"
-				(path "/2032c8af-d55b-45dc-b426-987eba9ab6b5"
-					(reference "C10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3.3V")
 		(at 45.72 218.44 0)
 		(unit 1)
@@ -33420,8 +34777,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 24.13 31.75 0)
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 17.78 27.94 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -33432,7 +34789,7 @@
 		(fields_autoplaced yes)
 		(uuid "eaa77f35-3d3b-416f-8fb8-79a5a2f38abc")
 		(property "Reference" "H3"
-			(at 26.67 30.4799 0)
+			(at 20.32 25.3999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33442,8 +34799,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MountingHole"
-			(at 26.67 33.0199 0)
+		(property "Value" "MountingHole_Pad"
+			(at 20.32 27.9399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -33453,8 +34810,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_4.3mm_M4"
-			(at 24.13 31.75 0)
+		(property "Footprint" "pem_mounting_holes:PEM_MountingHole_4mm_Pad"
+			(at 17.78 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33465,7 +34822,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 24.13 31.75 0)
+			(at 17.78 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33475,8 +34832,8 @@
 				)
 			)
 		)
-		(property "Description" "Mounting Hole without connection"
-			(at 24.13 31.75 0)
+		(property "Description" "Mounting Hole with connection"
+			(at 17.78 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33485,6 +34842,9 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(pin "1"
+			(uuid "55e733d7-f0e6-4e39-a73d-717ea21eaecf")
 		)
 		(instances
 			(project "mcb"

@@ -2573,16 +2573,6 @@
 		)
 		(uuid "08b58868-306e-49b5-aab9-ad8653ca6800")
 	)
-	(label "STEPPER_VREF"
-		(at 49.53 88.9 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "0cb35f4c-9f28-44c3-b66a-511c8524faa2")
-	)
 	(label "B+"
 		(at 130.81 93.98 0)
 		(effects
@@ -2650,6 +2640,30 @@
 		(uuid "9f9c5c1e-5660-47c2-92c6-ad9c75c0bda3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 71.0377 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "STEPPER_VREF"
+		(shape input)
+		(at 49.53 88.9 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e5768cde-6668-438a-a258-5423fcbc3540")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 32.6959 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6470,7 +6484,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:VQFN-24-1EP_4x4mm_P0.5mm_EP2.45x2.45mm_ThermalVias"
+		(property "Footprint" "drv8434s:VQFN-24-1EP_4x4mm_P0.5mm_EP2.45x2.45mm_ThermalVias"
 			(at 107.95 81.28 0)
 			(hide yes)
 			(show_name no)

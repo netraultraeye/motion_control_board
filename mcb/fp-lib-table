@@ -10,4 +10,6 @@
 	(lib (name "wago_733") (type "KiCad") (uri "${KIPRJMOD}/wago_733.pretty") (options "") (descr ""))
 	(lib (name "pheonix-connectors") (type "KiCad") (uri "${KIPRJMOD}/pheonix-connectors.pretty") (options "") (descr ""))
 	(lib (name "ti_buffers") (type "KiCad") (uri "${KIPRJMOD}/ti_buffers.pretty") (options "") (descr ""))
+	(lib (name "ti_stepper_drivers") (type "KiCad") (uri "${KIPRJMOD}/ti_stepper_drivers.pretty") (options "") (descr ""))
+	(lib (name "pem_mounting_holes") (type "KiCad") (uri "${KIPRJMOD}/pem_mounting_holes.pretty") (options "") (descr ""))
 )
